@@ -1,0 +1,903 @@
+id: 004f2df8-c59a-489d-a194-591b12a70e4b
+name: R-Programming GitLab CICD Templates
+project_id: f6c70f77-6c5d-4a0c-b632-8c39dbb79680
+global_imports: []
+python_global_imports: ''
+r_global_imports: ''
+requirements: []
+linux_packages: []
+environment_variables: []
+is_public: false
+organization_id: fc2ea7f9-9321-48a8-a740-f7ed82110036
+layers:
+- blocks:
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 02ee71d2-f12a-4f33-a8f9-91b968d0d69e
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.repository_overview
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 17400
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 041ecba0-5c30-4047-a0c6-c2d530df6e31
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.prepare_upload_data
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 16000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 1011f31e-7437-44d0-a74c-165943739b0a
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.update_saved_ci_file
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 15800
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 1911cafd-3c98-4a4a-9151-ed2a38feab54
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.join_drop_column
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 22000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 1e05a24f-3054-46e3-a81a-4dbda826e4ee
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: audit.check_additional_dependencies
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 24600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 1fc570f2-c52f-43e0-b4e2-ae952f3efd93
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.usage_instructions
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 1400
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 20ad8b75-8ac3-4cb3-8c40-593c5015403a
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.import_dataset
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 30362289-c867-40e0-bf99-a6363b3a4bd5
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: incremental.fetch_previous_week
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 10000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 30737d3d-24c9-4df2-bd2f-6a940245267e
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: incremental.summary
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 14000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 31133f38-60d4-45a6-86b9-61ead5e5f4aa
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.validation_summary
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 13000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 42dd143f-58d0-4d3c-8171-56a7a11bca52
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: qc.summary_report
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 49e27988-76c8-4034-8f60-507ab97f4120
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: audit.final_dependency_report
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 26000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 4db46dfc-0f72-4f96-af49-422a6b004efd
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.authenticate
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 51aa7a6c-ac43-4933-b0d5-6db4121df170
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.config_example
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 18800
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 52fb6de5-7a10-4437-b77d-ced418c21a18
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.create_folder_if_needed
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 18000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 56dcb4c3-e519-4e80-a2f3-45bd04c9fb41
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.upload_dataset_via_api
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 20000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 5896b471-b503-48a3-9099-616431193551
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.join_documentation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 4200
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 58c013f8-ff71-48b1-aaaf-66dea341163f
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.deployment_guide
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 21600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 6708732b-5d2f-443f-ba73-88a08cf2bc66
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.qc_workflow_overview
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 5600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 6b428e74-068b-4e1e-a349-85f0e4a60375
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.ci_documentation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 11600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 755e633b-8d51-45e5-9b61-13338d798152
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: scripts.verify_files
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 21600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 79d6b7ad-e237-4689-b7b7-71fdebb1cac6
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.create_dependencies_doc
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 24600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 8be377b0-fed3-40d2-8b18-467b65279cd6
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: incremental.append_new_rows
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 12000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 98a91157-b973-43aa-beb3-5b374e54ce6b
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: qc.apply_qc_logic
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 993e1e8c-a83e-46d0-8a65-ef6cc7b244a4
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.final_structure_summary
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 24600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 99eaa5df-dd13-45d3-8f49-753f43cda890
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: pipeline.architecture_overview
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 8600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 9cb8778b-3764-488a-8d72-ac172d66baf0
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: scripts.generate_r_files
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 29000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: 9ced58a4-147d-483a-ae6c-e3d0eedcc2ae
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.save_ci_and_readme
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 20200
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: 9ee5cf44-160b-4d0e-bf4f-ae52c31cbf62
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.readme_content
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 26000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: a28be94c-2789-49f9-b171-977a623a6293
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: audit.generate_summary_json
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 24600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: a4b1467c-3f11-4b1b-b0ee-d3c6ab466abe
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.environment_variables_guide
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 14400
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: a5877a6e-1dc5-45d0-ae1b-95e0370fd9f3
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.join_verification
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 24000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: a6aee2b8-9fa7-4ba9-8213-cf7b8f9a8595
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.save_r_scripts_to_files
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 20200
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: ad59ddc2-0011-48a4-b29e-4e9ea7427908
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.save_ci_file
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 13000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: aed4f68c-9eeb-47b5-b3e1-9bd7be983866
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: qc.sample_flagged_records
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 1400
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: bb7beb7b-6e2e-44cf-9142-cc4587acf205
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.package_summary
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 20200
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: bea447d8-0c40-4682-a55b-a2480dd426b5
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: audit.extract_r_packages
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 24600
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: bfd3f3a7-3c97-4f5b-a9c0-e9ef82708310
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: docs.final_documentation_summary
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 36200
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: d453dc43-480e-470b-9dc3-e8903f9c7047
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.env_example_content
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 27400
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: d90fb564-9335-42ec-96f7-d90449566667
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: template.config_example_content
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 28800
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: dddb926e-7af8-4025-9415-412d4c62b12a
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.generate_ci_config
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 13000
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings: null
+    description: ''
+    height: 1000
+    id: f45cdb8d-408a-47ef-a479-209acba28f48
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: crunch.upload_instructions
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 2800
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: f9aa2991-c453-44a1-9766-74af98bbaf32
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: qc.mock_data_generator
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 0
+  - auto_size: false
+    canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    compute_settings:
+      compute_environment_type: 1
+      executor_image_id: null
+    description: ''
+    height: 1000
+    id: fd393d72-7fdd-4884-9547-d58053711769
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    name: gitlab.enhanced_config_validation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 14400
+  canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+  edges:
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 0dc03682-6573-4f64-ab9a-d1c7e0c870ad
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: bea447d8-0c40-4682-a55b-a2480dd426b5
+    target: 1e05a24f-3054-46e3-a81a-4dbda826e4ee
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 11b31f9e-d588-4ab8-8310-e8f2ea5fc4df
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: ad59ddc2-0011-48a4-b29e-4e9ea7427908
+    target: fd393d72-7fdd-4884-9547-d58053711769
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 13e141d6-7934-4e34-a4b8-7f7fa96698cc
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: a6aee2b8-9fa7-4ba9-8213-cf7b8f9a8595
+    target: 755e633b-8d51-45e5-9b61-13338d798152
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 3240dc2a-21d0-4ed5-8c1d-ef4e0115a1dd
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: dddb926e-7af8-4025-9415-412d4c62b12a
+    target: ad59ddc2-0011-48a4-b29e-4e9ea7427908
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 382332f0-4a15-4b6e-98b8-6e7008d92e6a
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 79d6b7ad-e237-4689-b7b7-71fdebb1cac6
+    target: 993e1e8c-a83e-46d0-8a65-ef6cc7b244a4
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 499cb345-7187-46d4-9a44-9ef7df98d9ac
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 8be377b0-fed3-40d2-8b18-467b65279cd6
+    target: 30737d3d-24c9-4df2-bd2f-6a940245267e
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 4d11687f-4048-4bc0-899b-b0d7828c1737
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: ad59ddc2-0011-48a4-b29e-4e9ea7427908
+    target: 31133f38-60d4-45a6-86b9-61ead5e5f4aa
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 50529410-93ee-4642-abac-587dcea4f70b
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 30362289-c867-40e0-bf99-a6363b3a4bd5
+    target: 8be377b0-fed3-40d2-8b18-467b65279cd6
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 5d7fda63-c432-46a4-b609-d40d5e67d6f4
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: f9aa2991-c453-44a1-9766-74af98bbaf32
+    target: 98a91157-b973-43aa-beb3-5b374e54ce6b
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 63962577-e6cd-4d7b-bfaa-1a951dee2115
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: a6aee2b8-9fa7-4ba9-8213-cf7b8f9a8595
+    target: 9ced58a4-147d-483a-ae6c-e3d0eedcc2ae
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 7a0453dc-a868-440d-b500-7496b9355594
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 4db46dfc-0f72-4f96-af49-422a6b004efd
+    target: 20ad8b75-8ac3-4cb3-8c40-593c5015403a
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 8155aef7-c39b-41e3-ab09-893c8cf46af0
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: ad59ddc2-0011-48a4-b29e-4e9ea7427908
+    target: 9ced58a4-147d-483a-ae6c-e3d0eedcc2ae
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 91209dfb-359e-4287-92bb-8e281f44f369
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 30737d3d-24c9-4df2-bd2f-6a940245267e
+    target: 041ecba0-5c30-4047-a0c6-c2d530df6e31
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: 9af1ee5b-4cb2-409b-aa36-58cae450e04c
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 52fb6de5-7a10-4437-b77d-ced418c21a18
+    target: 56dcb4c3-e519-4e80-a2f3-45bd04c9fb41
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: a6c5cfe6-9d4c-4c08-b16f-0be287b07166
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 42dd143f-58d0-4d3c-8171-56a7a11bca52
+    target: 30362289-c867-40e0-bf99-a6363b3a4bd5
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: b1ce48fd-2605-41f4-9d6c-2072389d0f7b
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 041ecba0-5c30-4047-a0c6-c2d530df6e31
+    target: 52fb6de5-7a10-4437-b77d-ced418c21a18
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: bbc64e61-2ebd-40a5-a71d-2b2f4bc8e282
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 20ad8b75-8ac3-4cb3-8c40-593c5015403a
+    target: f9aa2991-c453-44a1-9766-74af98bbaf32
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: c041f376-a635-4fc0-a721-881c31f2ee67
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 98a91157-b973-43aa-beb3-5b374e54ce6b
+    target: aed4f68c-9eeb-47b5-b3e1-9bd7be983866
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: c5af34f1-9982-4b84-b70e-95056ba88fe2
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: a28be94c-2789-49f9-b171-977a623a6293
+    target: 79d6b7ad-e237-4689-b7b7-71fdebb1cac6
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: c6afeba4-0e58-46bb-9745-f4653be1c95f
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 1e05a24f-3054-46e3-a81a-4dbda826e4ee
+    target: a28be94c-2789-49f9-b171-977a623a6293
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: dd257cfd-e024-492d-a682-9b983e7a6279
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 9ced58a4-147d-483a-ae6c-e3d0eedcc2ae
+    target: bb7beb7b-6e2e-44cf-9142-cc4587acf205
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: ee6834e7-9fb7-415a-8905-d4e7ad227b8e
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 98a91157-b973-43aa-beb3-5b374e54ce6b
+    target: 42dd143f-58d0-4d3c-8171-56a7a11bca52
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: f1de558a-b02a-49a4-a7c9-648c748b1e81
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 56dcb4c3-e519-4e80-a2f3-45bd04c9fb41
+    target: 1911cafd-3c98-4a4a-9151-ed2a38feab54
+  - canvas_id: 004f2df8-c59a-489d-a194-591b12a70e4b
+    id: ff541025-31c8-493c-b41b-f627ed5d5230
+    layer_id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+    source: 1911cafd-3c98-4a4a-9151-ed2a38feab54
+    target: a5877a6e-1dc5-45d0-ae1b-95e0370fd9f3
+  id: 0bf37e7c-e7ce-4eb8-8840-1caeb8672ef4
+  name: Development
+  type: 1
+assets: []
